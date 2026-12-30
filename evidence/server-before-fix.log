@@ -1,0 +1,74 @@
+
+===== Lần 1: POST /api/bookings body="{bad" =====
+
+> server
+> node server/index.js
+
+(node:17732) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+App listening on port 60650
+<anonymous_script>:1
+{bad
+ ^
+
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at Server.<anonymous> (file:///C:/Users/bk1/Downloads/homework-session-13-bank/ex02/app/server/index.js:110:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.20.0
+
+===== Lần 2: POST /api/bookings body="" =====
+
+> server
+> node server/index.js
+
+(node:4240) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+App listening on port 60650
+<anonymous_script>:1
+
+
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at Server.<anonymous> (file:///C:/Users/bk1/Downloads/homework-session-13-bank/ex02/app/server/index.js:110:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.20.0
+
+===== Lần 3: POST /api/bookings body="null" =====
+
+> server
+> node server/index.js
+
+(node:8396) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+App listening on port 60650
+file:///C:/Users/bk1/Downloads/homework-session-13-bank/ex02/app/server/index.js:112
+      roomId,
+      ^
+
+TypeError: Cannot destructure property 'roomId' of 'body' as it is null.
+    at Server.<anonymous> (file:///C:/Users/bk1/Downloads/homework-session-13-bank/ex02/app/server/index.js:112:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.20.0
+
+===== Lần 6: PATCH /api/bookings/1/cancel body="{bad" =====
+
+> server
+> node server/index.js
+
+(node:2828) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+App listening on port 60650
+<anonymous_script>:1
+{bad
+ ^
+
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at Server.<anonymous> (file:///C:/Users/bk1/Downloads/homework-session-13-bank/ex02/app/server/index.js:201:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.20.0
